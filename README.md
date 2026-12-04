@@ -164,5 +164,5 @@ Criadas ao compilar/executar (não vão para o repositório): `bin/` (classes co
 
 ## 👨‍💻 Autor
 
-**Seu Nome** — Disciplina de Programação Orientada a Objetos
-Professor(a): *Nome do professor* · Instituição: *Nome da instituição* · 2026
+**Randson Bredley** — Disciplina de Programação Orientada a Objetos
+Professor(a): *Guilherme Cavalcanti* · Instituição: *IFPE - Campus Belo Jardim* · 2026
