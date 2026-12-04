@@ -1,9 +1,9 @@
-2026-12-03 02:05:17.742: [INFO] CurrentProfilePath: C:\Users\rands\Desktop\PROJETO-FINAL\ConstruMax\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-12-03 02:05:17.742: [INFO] Profiles total count: 1
-2026-12-03 02:05:17.742: [INFO] Profile: name=Perfil 1 path=C:\Users\rands\Desktop\PROJETO-FINAL\ConstruMax\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
-2026-12-03 02:05:17.742: [INFO] LastUsedProfileDir: C:\Users\rands\Desktop\PROJETO-FINAL\ConstruMax\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
-2026-12-03 02:05:17.742: [INFO] OnDoneLoading sync enabled: 0
-2026-12-03 02:05:17.742: [INFO] BookmarkModelLoaded, ids_reassigned: 0
-2026-12-03 02:05:17.742: [INFO] BookmarksLoadDropped droppedNodes=0
-2026-12-03 02:05:17.742: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
-2026-12-03 02:05:22.636: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 11:41:05.696: [INFO] CurrentProfilePath: C:\Users\rands\Desktop\ConstruMax\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 11:41:05.696: [INFO] Profiles total count: 1
+2026-12-04 11:41:05.696: [INFO] Profile: name=Perfil 1 path=C:\Users\rands\Desktop\ConstruMax\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-04 11:41:05.696: [INFO] LastUsedProfileDir: C:\Users\rands\Desktop\ConstruMax\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-04 11:41:05.696: [INFO] OnDoneLoading sync enabled: 0
+2026-12-04 11:41:05.696: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-04 11:41:05.696: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-04 11:41:05.696: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-04 11:41:15.842: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

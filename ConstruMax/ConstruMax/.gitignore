@@ -1,7 +1,5 @@
-bin/
 out/
 dados/
 dados_teste/
 faturas/
 fontes.txt
-*.class
